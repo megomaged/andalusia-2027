@@ -1,0 +1,1 @@
+import{I as e}from"./index-Bi3GzqYc.js";var t=e();function n({as:e=`h2`,lines:n,className:r}){return(0,t.jsx)(e,{className:r,"data-lines":!0,children:n.map((e,n)=>(0,t.jsx)(`span`,{className:`ln`,children:(0,t.jsx)(`span`,{children:e})},n))})}export{n as t};
