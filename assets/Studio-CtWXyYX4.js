@@ -1,0 +1,1 @@
+import e from"./Story-DPJ_HGTE.js";import{n as t,t as n}from"./registry-V3_x83WI.js";import{I as r}from"./index-Bcksht-e.js";var i=r();function a(){return(0,i.jsx)(e,{registry:n,chapters:t})}export{a as default};
