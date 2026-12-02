@@ -1,0 +1,1 @@
+import e from"./Story-BI9UcJOz.js";import{n as t,t as n}from"./registry-CG_-slhR.js";import{I as r}from"./index-DnM9SiEh.js";var i=r();function a(){return(0,i.jsx)(e,{registry:n,chapters:t})}export{a as default};
